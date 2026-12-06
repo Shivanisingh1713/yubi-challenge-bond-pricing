@@ -1,8 +1,8 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
-**Candidate Name:** [YOUR FULL NAME]  
-**Institution & Roll Identifier:** [YOUR COLLEGE NAME | YOUR ROLL NUMBER]  
-**GitHub Repository Link:** [YOUR PUBLIC GITHUB REPO URL]  
-**Target Commit Hash:** [EXACT GIT COMMIT SHA SUBMITTED TO COORDINATOR]
+**Candidate Name:** Shivani Kumari  
+**Institution & Roll Identifier:** Vellore Institute of Technology, Vellore | 23BCB0142  
+**GitHub Repository Link:** https://github.com/Shivanisingh1713/yubi-challenge-bond-pricing  
+**Target Commit Hash:** Frozen `main` HEAD SHA (submitted to campus coordinator prior to 5:00 PM IST)
 
 ## 1. Problem Definition
 Institutional fixed-income platforms require deterministic valuation across heterogeneous term sheets—arbitrary day-count conventions, irregular stubs, end-of-month (EOM) rolls, amortizing/step-up/floating coupons, and embedded call/put options—while scaling from single-ticket `Decimal` precision to portfolio-wide risk and primary-issuance demand clearing under price elasticity.
